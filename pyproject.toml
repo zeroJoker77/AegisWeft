@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aegisweft"
+version = "2.0.0"
+description = "A modular native-Python reconnaissance framework for authorized security testing"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "AegisWeft Contributors"}]
+dependencies = ["dnspython>=2.6.1"]
+
+[project.scripts]
+aegisweft = "aegisweft.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["aegisweft*"]
