@@ -32,7 +32,7 @@
 ## Installation
 
 ```bash
-git clone https://github.com/<YOUR-USERNAME>/AegisWeft.git
+git clone https://github.com/zeroJoker77/AegisWeft.git
 cd AegisWeft
 python -m venv .venv
 
