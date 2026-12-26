@@ -1,7 +1,7 @@
 # AegisWeft
 
 **AegisWeft 2.0.0** is a modular, native-Python reconnaissance framework for authorized penetration testing and controlled lab environments. It combines domain discovery, DNS enumeration, web probing, heuristic technology fingerprinting, bounded same-origin crawling, JavaScript endpoint extraction, TLS/header inspection, and persistent SQLite storage.
-
+> Originally built in 2019 as a simple recon script; rebuilt in 2026 as the modular framework in this repo (v2.0.0).
 ## Features
 
 - Passive subdomain discovery through Certificate Transparency (`crt.sh`)
